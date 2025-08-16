@@ -829,3 +829,286 @@ document.addEventListener("keydown", (e) => {
 			break;
 	}
 });
+
+// ===== BLOG FUNCTIONALITY =====
+// Blog posts data
+const blogPosts = {
+	"css-future-2025": {
+		title: "The Future of CSS: What's Coming in 2025",
+		date: "March 15, 2025",
+		category: "Web Development",
+		tags: ["CSS", "Web Development", "Frontend"],
+		content: `
+			<h2>Introduction</h2>
+			<p>CSS continues to evolve at an impressive pace, bringing new features that make web development more powerful and efficient. In this post, we'll explore the most exciting CSS features coming in 2025 and how they'll change the way we build websites.</p>
+			
+			<h2>Container Queries</h2>
+			<p>Container queries are one of the most anticipated CSS features. Unlike media queries that respond to viewport size, container queries allow elements to respond to their container's size. This opens up new possibilities for component-based design.</p>
+			
+			<pre><code>.card {
+  container-type: inline-size;
+}
+
+@container (min-width: 400px) {
+  .card {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+  }
+}</code></pre>
+			
+			<h2>Cascade Layers</h2>
+			<p>Cascade layers provide a way to control the specificity and cascade order of CSS rules. This is particularly useful for large projects where you need to manage styles from different sources.</p>
+			
+			<pre><code>@layer base, components, utilities;
+
+@layer base {
+  h1 { font-size: 2rem; }
+}
+
+@layer components {
+  .btn { padding: 0.5rem 1rem; }
+}</code></pre>
+			
+			<h2>Subgrid</h2>
+			<p>Subgrid allows grid items to participate in their parent's grid layout. This feature will make complex layouts much easier to achieve.</p>
+			
+			<h2>Conclusion</h2>
+			<p>These new CSS features represent a significant step forward in web development. They provide more powerful tools for creating responsive, maintainable, and performant websites. As these features become more widely supported, they'll become essential tools in every frontend developer's toolkit.</p>
+			
+			<blockquote>
+				"The future of CSS is not just about new properties, but about new ways of thinking about layout and design."
+			</blockquote>
+		`,
+	},
+	"modern-javascript-es2024": {
+		title: "Mastering Modern JavaScript: ES2024 Features",
+		date: "March 10, 2025",
+		category: "JavaScript",
+		tags: ["JavaScript", "ES2024", "Modern JS"],
+		content: `
+			<h2>Introduction</h2>
+			<p>JavaScript continues to evolve with each new ECMAScript release. ES2024 brings several exciting features that will improve code quality, developer experience, and application performance.</p>
+			
+			<h2>Array Grouping</h2>
+			<p>The new <code>Array.prototype.groupBy()</code> method allows you to group array elements by a key function, making data manipulation much cleaner.</p>
+			
+			<pre><code>const users = [
+  { name: 'Alice', age: 25 },
+  { name: 'Bob', age: 30 },
+  { name: 'Charlie', age: 25 }
+];
+
+const grouped = users.groupBy(user => user.age);
+// Result: { 25: [...], 30: [...] }</code></pre>
+			
+			<h2>Promise.withResolvers</h2>
+			<p>This new method creates a promise with external resolve and reject functions, useful for scenarios where you need to control promise resolution from outside.</p>
+			
+			<pre><code>const { promise, resolve, reject } = Promise.withResolvers();
+
+// Use resolve and reject as needed
+setTimeout(() => resolve('Success!'), 1000);</code></pre>
+			
+			<h2>Pipeline Operator</h2>
+			<p>The pipeline operator (<code>|></code>) allows for cleaner function composition and data transformation chains.</p>
+			
+			<pre><code>const result = data
+  |> filter(x => x > 0)
+  |> map(x => x * 2)
+  |> reduce((a, b) => a + b, 0);</code></pre>
+			
+			<h2>Conclusion</h2>
+			<p>ES2024 features focus on improving developer experience and code readability. These additions make JavaScript more expressive and powerful while maintaining backward compatibility.</p>
+		`,
+	},
+	"web-performance-guide": {
+		title: "Optimizing Web Performance: A Complete Guide",
+		date: "March 5, 2025",
+		category: "Performance",
+		tags: ["Performance", "Optimization", "Web Development"],
+		content: `
+			<h2>Why Performance Matters</h2>
+			<p>Web performance directly impacts user experience, conversion rates, and SEO rankings. A fast website is not just a nice-to-have—it's essential for success in today's competitive digital landscape.</p>
+			
+			<h2>Core Web Vitals</h2>
+			<p>Google's Core Web Vitals are key metrics that measure user experience:</p>
+			<ul>
+				<li><strong>Largest Contentful Paint (LCP):</strong> Measures loading performance</li>
+				<li><strong>First Input Delay (FID):</strong> Measures interactivity</li>
+				<li><strong>Cumulative Layout Shift (CLS):</strong> Measures visual stability</li>
+			</ul>
+			
+			<h2>Optimization Techniques</h2>
+			<h3>Code Splitting</h3>
+			<p>Split your JavaScript bundles to load only what's needed for each page:</p>
+			
+			<pre><code>// Dynamic import for code splitting
+const LazyComponent = React.lazy(() => import('./LazyComponent'));</code></pre>
+			
+			<h3>Image Optimization</h3>
+			<p>Use modern image formats and responsive images:</p>
+			
+			<pre><code>&lt;picture&gt;
+  &lt;source srcset="image.webp" type="image/webp"&gt;
+  &lt;img src="image.jpg" alt="Description"&gt;
+&lt;/picture&gt;</code></pre>
+			
+			<h2>Conclusion</h2>
+			<p>Performance optimization is an ongoing process. Regular monitoring and testing ensure your website remains fast and provides an excellent user experience.</p>
+		`,
+	},
+	"accessible-web-applications": {
+		title: "Building Accessible Web Applications",
+		date: "February 28, 2025",
+		category: "Accessibility",
+		tags: ["Accessibility", "A11y", "Web Development"],
+		content: `
+			<h2>The Importance of Accessibility</h2>
+			<p>Accessibility is not just about compliance—it's about creating inclusive experiences for all users. Approximately 15% of the world's population lives with some form of disability, making accessibility a crucial aspect of web development.</p>
+			
+			<h2>Semantic HTML</h2>
+			<p>Using semantic HTML elements provides structure and meaning to your content:</p>
+			
+			<pre><code>&lt;nav role="navigation" aria-label="Main navigation"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+			
+			<h2>ARIA Labels and Roles</h2>
+			<p>ARIA (Accessible Rich Internet Applications) provides additional information to assistive technologies:</p>
+			
+			<pre><code>&lt;button 
+  aria-label="Close modal"
+  aria-expanded="false"
+  aria-controls="modal-content"&gt;
+  ×
+&lt;/button&gt;</code></pre>
+			
+			<h2>Keyboard Navigation</h2>
+			<p>Ensure all interactive elements are keyboard accessible:</p>
+			
+			<pre><code>// Handle keyboard events
+element.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    handleClick();
+  }
+});</code></pre>
+			
+			<h2>Color and Contrast</h2>
+			<p>Maintain sufficient color contrast ratios (minimum 4.5:1 for normal text) and don't rely solely on color to convey information.</p>
+			
+			<h2>Conclusion</h2>
+			<p>Building accessible web applications benefits everyone. It improves SEO, expands your audience, and creates better user experiences for all users.</p>
+		`,
+	},
+};
+
+// ===== BLOG MODAL MANAGEMENT =====
+function showBlogPost(postId) {
+	const modal = document.getElementById("blog-modal");
+	const post = blogPosts[postId];
+
+	if (!post) {
+		console.error("Blog post not found:", postId);
+		return;
+	}
+
+	// Update modal content
+	document.getElementById("blog-post-title").textContent = post.title;
+	document.getElementById("blog-post-date").textContent = post.date;
+	document.getElementById("blog-post-category").textContent = post.category;
+	document.getElementById("blog-post-body").innerHTML = post.content;
+
+	// Update tags
+	const tagsContainer = document.querySelector(".blog-post__tags");
+	tagsContainer.innerHTML = post.tags
+		.map((tag) => `<span class="blog-post__tag">${tag}</span>`)
+		.join("");
+
+	// Show modal
+	modal.classList.add("blog-modal--visible");
+	modal.setAttribute("aria-hidden", "false");
+	document.body.style.overflow = "hidden";
+
+	// Scroll to top of modal content
+	const content = modal.querySelector(".blog-modal__content");
+	content.scrollTop = 0;
+}
+
+function hideBlogPost() {
+	const modal = document.getElementById("blog-modal");
+	modal.classList.remove("blog-modal--visible");
+	modal.setAttribute("aria-hidden", "true");
+	document.body.style.overflow = "";
+}
+
+function shareBlogPost() {
+	const title = document.getElementById("blog-post-title").textContent;
+	const url = window.location.href;
+
+	if (navigator.share) {
+		navigator.share({
+			title: title,
+			url: url,
+		});
+	} else {
+		// Fallback: copy to clipboard
+		navigator.clipboard.writeText(url).then(() => {
+			alert("Link copied to clipboard!");
+		});
+	}
+}
+
+// Add keyboard support for blog modal
+document.addEventListener("keydown", (e) => {
+	const modal = document.getElementById("blog-modal");
+	if (!modal.classList.contains("blog-modal--visible")) return;
+
+	if (e.key === "Escape") {
+		hideBlogPost();
+	}
+});
+
+// ===== BLOG CARD ANIMATIONS =====
+class BlogAnimationObserver {
+	constructor() {
+		this.blogCards = document.querySelectorAll(".blog-card");
+		this.init();
+	}
+
+	init() {
+		this.setupBlogCardsObserver();
+	}
+
+	setupBlogCardsObserver() {
+		const observer = new IntersectionObserver(
+			(entries) => {
+				entries.forEach((entry, index) => {
+					if (entry.isIntersecting) {
+						const card = entry.target;
+						setTimeout(() => {
+							card.classList.add("blog-card--visible");
+						}, index * 100); // Staggered animation
+						observer.unobserve(card);
+					}
+				});
+			},
+			{
+				threshold: 0.1,
+				rootMargin: "0px 0px -50px 0px",
+			}
+		);
+
+		this.blogCards.forEach((card) => {
+			observer.observe(card);
+		});
+	}
+}
+
+// Initialize blog animations when DOM is loaded
+document.addEventListener("DOMContentLoaded", () => {
+	new BlogAnimationObserver();
+});

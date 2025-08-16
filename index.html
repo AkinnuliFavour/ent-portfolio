@@ -58,6 +58,9 @@
               <a href="#projects" class="nav__link">Projects</a>
             </li>
             <li class="nav__item">
+              <a href="#blog" class="nav__link">Blog</a>
+            </li>
+            <li class="nav__item">
               <a href="#contact" class="nav__link">Contact</a>
             </li>
           </ul>
@@ -545,6 +548,149 @@
 						</div>
 					</article>
           
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section id="blog" class="blog" aria-labelledby="blog-title">
+        <div class="blog__container">
+          <div class="section-header">
+            <h2 id="blog-title" class="section-header__title">Latest Blog Posts</h2>
+            <p class="section-header__subtitle">Thoughts on web development, design, and technology</p>
+          </div>
+          
+          <div class="blog__grid">
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="blog-card__image">
+                <div class="blog-card__placeholder">
+                  <svg viewBox="0 0 100 60" class="blog-card__icon">
+                    <rect width="100" height="60" fill="currentColor" opacity="0.1" rx="8"/>
+                    <rect width="80" height="3" x="10" y="15" fill="currentColor" opacity="0.3" rx="1"/>
+                    <rect width="70" height="3" x="10" y="22" fill="currentColor" opacity="0.2" rx="1"/>
+                    <rect width="60" height="3" x="10" y="29" fill="currentColor" opacity="0.2" rx="1"/>
+                    <rect width="50" height="3" x="10" y="36" fill="currentColor" opacity="0.1" rx="1"/>
+                    <rect width="40" height="3" x="10" y="43" fill="currentColor" opacity="0.1" rx="1"/>
+                    <circle cx="85" cy="20" r="3" fill="currentColor" opacity="0.3"/>
+                    <circle cx="85" cy="30" r="3" fill="currentColor" opacity="0.2"/>
+                    <circle cx="85" cy="40" r="3" fill="currentColor" opacity="0.1"/>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="blog-card__content">
+                <div class="blog-card__meta">
+                  <span class="blog-card__date">March 15, 2025</span>
+                  <span class="blog-card__category">Web Development</span>
+                </div>
+                
+                <h3 class="blog-card__title">The Future of CSS: What's Coming in 2025</h3>
+                <p class="blog-card__excerpt">
+                  CSS continues to evolve with exciting new features. From container queries to cascade layers, 
+                  discover the latest advancements that will shape the future of web styling...
+                </p>
+                
+                <button class="btn btn--small btn--secondary" onclick="showBlogPost('css-future-2025')">
+                  Read More
+                </button>
+              </div>
+            </article>
+            
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="blog-card__image">
+                <div class="blog-card__placeholder">
+                  <svg viewBox="0 0 100 60" class="blog-card__icon">
+                    <rect width="100" height="60" fill="currentColor" opacity="0.1" rx="8"/>
+                    <rect width="60" height="8" x="20" y="15" fill="currentColor" opacity="0.3" rx="4"/>
+                    <rect width="40" height="6" x="30" y="30" fill="currentColor" opacity="0.2" rx="3"/>
+                    <circle cx="25" cy="45" r="3" fill="currentColor" opacity="0.3"/>
+                    <circle cx="50" cy="45" r="3" fill="currentColor" opacity="0.2"/>
+                    <circle cx="75" cy="45" r="3" fill="currentColor" opacity="0.2"/>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="blog-card__content">
+                <div class="blog-card__meta">
+                  <span class="blog-card__date">March 10, 2025</span>
+                  <span class="blog-card__category">JavaScript</span>
+                </div>
+                
+                <h3 class="blog-card__title">Mastering Modern JavaScript: ES2024 Features</h3>
+                <p class="blog-card__excerpt">
+                  JavaScript is constantly evolving with new features and improvements. Let's explore the 
+                  latest ES2024 features and how they can improve your code quality and developer experience...
+                </p>
+                
+                <button class="btn btn--small btn--secondary" onclick="showBlogPost('modern-javascript-es2024')">
+                  Read More
+                </button>
+              </div>
+            </article>
+            
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="blog-card__image">
+                <div class="blog-card__placeholder">
+                  <svg viewBox="0 0 100 60" class="blog-card__icon">
+                    <rect width="100" height="60" fill="currentColor" opacity="0.1" rx="8"/>
+                    <rect width="80" height="3" x="10" y="15" fill="currentColor" opacity="0.3" rx="1"/>
+                    <rect width="70" height="3" x="10" y="22" fill="currentColor" opacity="0.2" rx="1"/>
+                    <rect width="75" height="3" x="10" y="29" fill="currentColor" opacity="0.2" rx="1"/>
+                    <rect width="60" height="3" x="10" y="36" fill="currentColor" opacity="0.1" rx="1"/>
+                    <rect width="15" height="15" x="75" y="40" fill="currentColor" opacity="0.2" rx="2"/>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="blog-card__content">
+                <div class="blog-card__meta">
+                  <span class="blog-card__date">March 5, 2025</span>
+                  <span class="blog-card__category">Performance</span>
+                </div>
+                
+                <h3 class="blog-card__title">Optimizing Web Performance: A Complete Guide</h3>
+                <p class="blog-card__excerpt">
+                  Performance is crucial for user experience and SEO. Learn the essential techniques for 
+                  optimizing your web applications, from code splitting to image optimization...
+                </p>
+                
+                <button class="btn btn--small btn--secondary" onclick="showBlogPost('web-performance-guide')">
+                  Read More
+                </button>
+              </div>
+            </article>
+            
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="400">
+              <div class="blog-card__image">
+                <div class="blog-card__placeholder">
+                  <svg viewBox="0 0 100 60" class="blog-card__icon">
+                    <rect width="100" height="60" fill="currentColor" opacity="0.1" rx="8"/>
+                    <rect width="25" height="25" x="15" y="17" fill="currentColor" opacity="0.3" rx="4"/>
+                    <rect width="35" height="4" x="45" y="20" fill="currentColor" opacity="0.3" rx="2"/>
+                    <rect width="25" height="3" x="45" y="28" fill="currentColor" opacity="0.2" rx="1"/>
+                    <rect width="20" height="3" x="45" y="35" fill="currentColor" opacity="0.2" rx="1"/>
+                    <circle cx="80" cy="30" r="6" fill="currentColor" opacity="0.2"/>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="blog-card__content">
+                <div class="blog-card__meta">
+                  <span class="blog-card__date">February 28, 2025</span>
+                  <span class="blog-card__category">Accessibility</span>
+                </div>
+                
+                <h3 class="blog-card__title">Building Accessible Web Applications</h3>
+                <p class="blog-card__excerpt">
+                  Accessibility should be a priority, not an afterthought. Discover best practices for 
+                  creating inclusive web applications that work for everyone, regardless of abilities...
+                </p>
+                
+                <button class="btn btn--small btn--secondary" onclick="showBlogPost('accessible-web-applications')">
+                  Read More
+                </button>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -1064,6 +1210,48 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- Blog Modal -->
+    <div id="blog-modal" class="blog-modal" aria-hidden="true">
+        <div class="blog-modal__overlay" onclick="hideBlogPost()"></div>
+        <div class="blog-modal__content">
+            <div class="blog-modal__header">
+                <button class="blog-modal__close" onclick="hideBlogPost()" aria-label="Close blog post">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            
+            <article class="blog-post" id="blog-post-content">
+                <header class="blog-post__header">
+                    <div class="blog-post__meta">
+                        <span class="blog-post__date" id="blog-post-date">March 15, 2025</span>
+                        <span class="blog-post__category" id="blog-post-category">Web Development</span>
+                    </div>
+                    <h1 class="blog-post__title" id="blog-post-title">The Future of CSS: What's Coming in 2025</h1>
+                </header>
+                
+                <div class="blog-post__content" id="blog-post-body">
+                    <!-- Blog content will be dynamically loaded here -->
+                </div>
+                
+                <footer class="blog-post__footer">
+                    <div class="blog-post__tags">
+                        <span class="blog-post__tag">CSS</span>
+                        <span class="blog-post__tag">Web Development</span>
+                        <span class="blog-post__tag">Frontend</span>
+                    </div>
+                    <div class="blog-post__share">
+                        <button class="btn btn--small btn--secondary" onclick="shareBlogPost()">
+                            Share Post
+                        </button>
+                    </div>
+                </footer>
+            </article>
         </div>
     </div>
 
